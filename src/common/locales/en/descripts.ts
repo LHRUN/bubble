@@ -178,5 +178,29 @@ export const descripts: Record<string, string[]> = {
     `
 <img src="koi/koi.gif" width="256" alt="My koi" />
     `
+  ],
+  'kubectl get pods card': [
+    '1. An animated terminal card that shows your recent public pull requests as kubectl pods. Open pull requests are Running, merged ones are Completed, and comment counts show as RESTARTS.',
+    '2. Copy the workflow from https://github.com/DreamsOfImran/kubectl-pods-card into your profile repository (the one named after your username) as .github/workflows/kubectl-pods.yml, then run it once from the Actions tab.',
+    "3. Add this to that repository's README and replace <user> with your GitHub username. The workflow redraws the card every 6 hours:",
+    `
+<img src="https://raw.githubusercontent.com/<user>/<user>/output-kubectl/kubectl-pods.svg" alt="kubectl get pods" />
+    `
+  ],
+  'README Guestbook': [
+    '1. Lets visitors sign a guestbook on your profile README. They click a button, submit a short issue, and their avatar and message appear after the workflow runs.',
+    '2. In that profile repository, set Actions workflow permissions to read and write, then copy the workflow from https://github.com/DreamsOfImran/readme-guestbook as .github/workflows/guestbook.yml.',
+    '3. Add the sign button and the guestbook markers to the README, and replace <user> with your GitHub username:',
+    `
+<p align="center">
+  <a href="https://github.com/<user>/<user>/issues/new?title=guestbook%3A%20sign&body=Hi!%20%F0%9F%91%8B">
+    <img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Sign%20my%20guestbook-36BCF7?style=for-the-badge" alt="Sign my guestbook" />
+  </a>
+</p>
+
+<!-- GUESTBOOK:START -->
+<p align="center"><i>No signatures yet. Be the first!</i></p>
+<!-- GUESTBOOK:END -->
+    `
   ]
 };

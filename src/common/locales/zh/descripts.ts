@@ -169,5 +169,29 @@ export const descripts: Record<string, string[]> = {
     `
 <img src="koi/koi.gif" width="256" alt="My koi" />
     `
+  ],
+  'kubectl get pods card': [
+    '1. 一张会动的终端卡片，把你最近的公开 Pull Request 显示成 kubectl 的 pod。还开着的是 Running，已合并的是 Completed，评论数显示为 RESTARTS。',
+    '2. 把 https://github.com/DreamsOfImran/kubectl-pods-card 里的 workflow 拷到你的个人仓库（仓库名和用户名相同）的 .github/workflows/kubectl-pods.yml，然后在 Actions 里手动跑一次。',
+    '3. 把下面这段加到该仓库的 README，并把 <user> 换成你的 GitHub 用户名。workflow 每 6 小时重绘一次：',
+    `
+<img src="https://raw.githubusercontent.com/<user>/<user>/output-kubectl/kubectl-pods.svg" alt="kubectl get pods" />
+    `
+  ],
+  'README Guestbook': [
+    '1. 让访客在你的个人主页 README 上签名。对方点按钮、提交一条简短 issue 后，头像和留言会出现在页面上。',
+    '2. 在该个人仓库里把 Actions 的 workflow 权限设为可读写，再把 https://github.com/DreamsOfImran/readme-guestbook 里的 workflow 拷成 .github/workflows/guestbook.yml。',
+    '3. 把签名按钮和留言区标记加到 README，并把 <user> 换成你的 GitHub 用户名：',
+    `
+<p align="center">
+  <a href="https://github.com/<user>/<user>/issues/new?title=guestbook%3A%20sign&body=Hi!%20%F0%9F%91%8B">
+    <img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Sign%20my%20guestbook-36BCF7?style=for-the-badge" alt="Sign my guestbook" />
+  </a>
+</p>
+
+<!-- GUESTBOOK:START -->
+<p align="center"><i>No signatures yet. Be the first!</i></p>
+<!-- GUESTBOOK:END -->
+    `
   ]
 };

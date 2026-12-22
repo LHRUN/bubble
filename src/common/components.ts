@@ -205,5 +205,15 @@ export const ComponentCardList: Array<
     name: 'Git koi',
     previewImage:
       'https://raw.githubusercontent.com/yalongwastaken/yalongwastaken/main/koi/koi.gif'
+  },
+  {
+    name: 'kubectl get pods card',
+    previewImage:
+      'https://raw.githubusercontent.com/DreamsOfImran/kubectl-pods-card/main/docs/theme-tokyonight.svg'
+  },
+  {
+    name: 'README Guestbook',
+    previewImage:
+      'https://raw.githubusercontent.com/DreamsOfImran/readme-guestbook/main/docs/demo.png'
   }
 ];
